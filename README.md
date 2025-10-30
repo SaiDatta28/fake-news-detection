@@ -15,6 +15,26 @@ Fake news spreads misinformation quickly online. The aim is to automatically cla
 6. Models: Logistic Regression, Random Forest, SVM
 7. Evaluation metrics: Accuracy, Precision, Recall, F1 score
 
+## Flow
+
+**Data Collection**  
+⬇️  
+**Data Preprocessing**  
+⬇️  
+**Text Vectorization (TF-IDF)**  
+⬇️  
+**Define and Calculate Features**  
+⬇️  
+**Apply Machine Learning Algorithms (Logistic Regression, Random Forest, SVM)**  
+⬇️  
+**Testing**  
+⬇️  
+**Evaluation (Accuracy, Precision, Recall, F1-Score)**  
+⬇️  
+**Results and Conclusions**
+
+
+
 ## Skills
 Python · Pandas · NumPy · Scikit-Learn · Matplotlib · Seaborn · NLP · TF-IDF · Machine Learning
 
